@@ -725,6 +725,7 @@
 /* t title · a author · y year · r recommendation · g genre · c colour family
    k dominant hex · s cover aspect (w/h) · p pages · u cover */
 var books = [
+  { t: "No Bad Parts", a: "Richard C. Schwartz", y: "2026", r: "X", g: "Non-Fiction", c: "White", k: "#ffffff", s: 0.666, p: 216, u: "https://covers.openlibrary.org/b/id/11984471-L.jpg" },
   { t: "Small Things Like These", a: "Claire Keegan", y: "2026", r: "", g: "Novel", c: "Green", k: "#017a3c", s: 0.648, p: 118, u: "https://covers.openlibrary.org/b/id/15096821-L.jpg" },
   { t: "Departure(s)", a: "Julian Barnes", y: "2026", r: "A", g: "Novel", c: "White", k: "#eeeeee", s: 0.666, p: 160, u: "https://covers.openlibrary.org/b/id/15169816-L.jpg" },
   { t: "The Genius Zone", a: "Gay Hendricks", y: "2026", r: "X", g: "Non-Fiction", c: "White", k: "#f2f4f3", s: 0.644, p: 160, u: "https://m.media-amazon.com/images/P/1250246547.01.L.jpg" },
@@ -897,6 +898,7 @@ var books = [
      colour comes within 10 of a spot here, it takes another from its cover. */
 
   var SPOT = {
+    "No Bad Parts": "#d8b408",
     "Small Things Like These": "#018241",
     "Departure(s)": "#d6ac48",
     "The Genius Zone": "#718fa5",
@@ -1330,6 +1332,7 @@ var books = [
      author, which finds it reliably. The four Amazon covers carry their
      ISBN in their own address. */
   var ISBN = {
+    "No Bad Parts": "1683646681",
     "Small Things Like These": "0802158749",
     "Departure(s)": "0593804503",
     "Echopraxia": "1784080489",
